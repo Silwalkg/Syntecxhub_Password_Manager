@@ -69,5 +69,8 @@ python password_manager.py
 
 ---
 
+## Author
+**Silwalkg** — Syntecxhub Cybersecurity Internship
+
 ## GitHub Repository
-Repository name: `Syntecxhub_PasswordManager`
+Repository name: `Syntecxhub_Password_Manager`
