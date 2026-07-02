@@ -1,0 +1,8 @@
+# Encrypted vault data — never commit these
+vault.enc
+vault.salt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
